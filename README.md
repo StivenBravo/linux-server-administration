@@ -1,4 +1,3 @@
-# linux-server-administration
 # Linux Server Administration
 
 Documentación práctica sobre instalación, configuración y administración de un servidor Linux utilizando Ubuntu Server.
