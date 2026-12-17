@@ -14,7 +14,6 @@ Este proyecto reúne procedimientos y comandos utilizados para administrar usuar
 - **Gestión de servicios:** systemd
 - **Base de datos:** MariaDB
 - **Cloud personal:** Nextcloud
-- **Compartición de archivos:** Samba
 - **Herramientas:** Git, cURL, htop, net-tools
 
 ## Contenido
@@ -27,7 +26,6 @@ Este proyecto reúne procedimientos y comandos utilizados para administrar usuar
 | [04 - Administración del sistema](04-administracion-del-sistema/) | Procesos, memoria, almacenamiento y servicios. |
 | [05 - Servidor web](05-servidor-web/) | Instalación y configuración de Apache. |
 | [06 - Nextcloud](06-nextcloud/) | Implementación de una nube privada con Nextcloud y MariaDB. |
-| [07 - Samba](07-samba/) | Configuración de compartición de archivos en red. |
 
 ## Objetivos del proyecto
 
